@@ -2,10 +2,6 @@
 
 把中文 PDF 翻译成可搜索、可复制的英文 PDF。支持简体、繁体和中英混排；扫描件可选用本地 OCR。
 
-[中文示例](examples/sample.zh.pdf) · [英文输出示例](examples/sample.en.pdf)（预置译文，仅用于展示排版）
-
-中文示例嵌入了 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 字体的子集。
-
 ## 快速开始
 
 需要 Python 3.10 或更新版本。以下命令从项目目录运行。
