@@ -41,6 +41,4 @@ python -m unittest discover -s tests -v
 
 测试使用模拟翻译接口，不消耗 API 额度。GitHub Actions 会在 Linux 和 Windows 上自动跑测试。
 
-发布到 GitHub：先创建空仓库，然后在解压后的项目目录运行下列命令，把远程地址换成你自己的仓库地址。`.gitignore` 默认排除本地环境、密钥配置和项目示例以外的 PDF；提交前仍请确认暂存区没有私人文件或密钥。
-
 项目使用 [MIT 许可证](LICENSE)。
