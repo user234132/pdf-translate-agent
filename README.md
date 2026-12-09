@@ -15,16 +15,6 @@ $env:OPENAI_API_KEY = "替换为你的 API Key"
 .\.venv\Scripts\pdf-translate.exe .\examples\sample.zh.pdf -o .\sample.en.pdf
 ```
 
-**macOS / Linux**
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install .
-export OPENAI_API_KEY="替换为你的 API Key"
-pdf-translate examples/sample.zh.pdf -o sample.en.pdf
-```
-
 默认模型为 `gpt-4.1-mini`，需要有 API 额度的密钥。可以用 `--model` 或 `PDF_TRANSLATE_MODEL` 更换。未指定 `-o` 时，在源 PDF 旁生成 `<文件名>.en.pdf`。默认不覆盖已有文件；确认要覆盖时可加 `--force`。运行 `pdf-translate --help` 查看全部参数，也可以用 `python -m pdf_translate_agent` 启动。
 
 ## 用本地模型，无需 OpenAI 密钥
