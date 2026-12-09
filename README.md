@@ -43,13 +43,4 @@ python -m unittest discover -s tests -v
 
 发布到 GitHub：先创建空仓库，然后在解压后的项目目录运行下列命令，把远程地址换成你自己的仓库地址。`.gitignore` 默认排除本地环境、密钥配置和项目示例以外的 PDF；提交前仍请确认暂存区没有私人文件或密钥。
 
-```bash
-git init -b main
-git add .
-git diff --cached --stat
-git commit -m "Initial release"
-git remote add origin https://github.com/YOUR-USER/pdf-translate-agent.git
-git push -u origin main
-```
-
 项目使用 [MIT 许可证](LICENSE)。
