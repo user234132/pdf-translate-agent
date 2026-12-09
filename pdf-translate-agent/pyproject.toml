@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-translate-agent"
+version = "0.1.0"
+description = "Translate Chinese PDFs into searchable English PDFs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "httpx>=0.23,<1",
+    "openai>=1.60,<3",
+    "pypdf>=5,<7",
+    "reportlab>=4,<5",
+]
+
+[project.optional-dependencies]
+ocr = ["pypdfium2>=4.30,<6", "pytesseract>=0.3.13,<1", "Pillow>=10"]
+
+[project.scripts]
+pdf-translate = "pdf_translate_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,8 @@
+openai<3,>=1.60
+pypdf<7,>=5
+reportlab<5,>=4
+
+[ocr]
+pypdfium2<6,>=4.30
+pytesseract<1,>=0.3.13
+Pillow>=10

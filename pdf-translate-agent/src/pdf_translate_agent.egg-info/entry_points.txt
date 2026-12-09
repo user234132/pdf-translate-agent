@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-translate = pdf_translate_agent.cli:main
