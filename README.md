@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36077032/README.md)
 # PDF Translate Agent
 
 把中文 PDF 翻译成可搜索、可复制的英文 PDF。支持简体、繁体和中英混排；扫描件可选用本地 OCR。
