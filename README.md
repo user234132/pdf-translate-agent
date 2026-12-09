@@ -17,17 +17,6 @@ $env:OPENAI_API_KEY = "替换为你的 API Key"
 
 默认模型为 `gpt-5.6-sol`，需要有 API 额度的密钥。可以用 `--model` 或 `PDF_TRANSLATE_MODEL` 更换。未指定 `-o` 时，在源 PDF 旁生成 `<文件名>.en.pdf`。默认不覆盖已有文件；确认要覆盖时可加 `--force`。运行 `pdf-translate --help` 查看全部参数，也可以用 `python -m pdf_translate_agent` 启动。
 
-## 用本地模型，无需 OpenAI 密钥
-
-安装并启动 [Ollama](https://ollama.com/)，下载示例模型，再指定本地地址和模型名称：
-
-```bash
-ollama pull qwen2.5:7b
-pdf-translate input.pdf --base-url http://127.0.0.1:11434/v1 --model qwen2.5:7b
-```
-
-也支持其他 OpenAI 兼容的 Chat Completions 接口。`--base-url` 可用 `OPENAI_BASE_URL` 设置；非本机的自定义服务必须使用 HTTPS，并使用单独的 `PDF_TRANSLATE_API_KEY`。程序不会把 `OPENAI_API_KEY` 发给自定义服务。
-
 ## 扫描件 / OCR
 
 在安装项目的同一个 Python 环境中执行 `python -m pip install ".[ocr]"`。另外安装 [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html)，将它加入 `PATH`，并用 `tesseract --list-langs` 确认所需语言已安装。默认需要 `chi_sim`、`chi_tra` 和 `eng` 三项；如果只装了简体中文和英文，可以指定：
